@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>과매도 브리핑 2026-12-04</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans+KR:wght@300;400;500;600&family=IBM+Plex+Serif:wght@600&display=swap">
+<style>
+:root{color-scheme:light;--paper:#f2f4f7;--card:#fff;--card-2:#f7f9fb;--ink:#0e151d;--ink-2:#46566a;
+--ink-3:#7c8ba0;--rule:#dfe5ec;--rule-strong:#c3cedb;--signal:#1857c4;--zone:rgba(24,87,196,.075);
+--signal-ink:#1857c4;--up:#0a8a3f;--down:#c23b3b;
+--shadow:0 1px 2px rgba(14,21,29,.05),0 8px 24px -16px rgba(14,21,29,.28)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--paper:#0b0f14;
+--card:#141b23;--card-2:#101720;--ink:#e9eef4;--ink-2:#9aabbd;--ink-3:#6b7c8f;--rule:#232c37;
+--rule-strong:#36434f;--signal:#6ba7ff;--zone:rgba(107,167,255,.12);--signal-ink:#8bbaff;
+--up:#3fbf6a;--down:#e66767;--shadow:0 1px 2px rgba(0,0,0,.4),0 8px 24px -16px rgba(0,0,0,.7)}}
+:root[data-theme="dark"]{color-scheme:dark;--paper:#0b0f14;--card:#141b23;--card-2:#101720;
+--ink:#e9eef4;--ink-2:#9aabbd;--ink-3:#6b7c8f;--rule:#232c37;--rule-strong:#36434f;--signal:#6ba7ff;
+--zone:rgba(107,167,255,.12);--signal-ink:#8bbaff;--up:#3fbf6a;--down:#e66767;
+--shadow:0 1px 2px rgba(0,0,0,.4),0 8px 24px -16px rgba(0,0,0,.7)}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+font-family:"IBM Plex Sans KR","Malgun Gothic",system-ui,sans-serif;font-weight:300;font-size:16px;
+line-height:1.72;-webkit-font-smoothing:antialiased}
+.wrap{max-width:900px;margin:0 auto;padding:0 24px 90px}
+h1,h2{font-family:"IBM Plex Serif",Georgia,serif;font-weight:600;margin:0;text-wrap:balance;letter-spacing:-.01em}
+p{margin:0}
+a{color:var(--signal-ink);text-decoration-thickness:1px;text-underline-offset:2px}
+:focus-visible{outline:2px solid var(--signal);outline-offset:3px;border-radius:2px}
+header{padding:56px 0 30px;border-bottom:1px solid var(--rule-strong)}
+.eyebrow{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:11.5px;font-weight:500;
+letter-spacing:.16em;text-transform:uppercase;color:var(--ink-3)}
+h1{font-size:clamp(28px,5vw,42px);line-height:1.14;margin-top:13px}
+.meta{display:flex;flex-wrap:wrap;gap:9px 26px;margin-top:20px;
+font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:12.5px;color:var(--ink-2);
+font-variant-numeric:tabular-nums}
+.meta b{color:var(--ink);font-weight:600}
+section{padding-top:48px}
+.sec-head{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 14px;margin-bottom:18px}
+.sec-head h2{font-size:20px}
+.sec-head .note{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:11.5px;color:var(--ink-3)}
+.panel{background:var(--card);border:1px solid var(--rule);border-radius:4px;box-shadow:var(--shadow)}
+.brief{padding:24px 28px;font-size:16px;color:var(--ink-2);max-width:none}
+.brief p+p{margin-top:12px}
+.brief strong{color:var(--ink);font-weight:500}
+.news-item{padding:19px 28px;border-bottom:1px solid var(--rule)}
+.news-item:last-child{border-bottom:none}
+.news-t{font-size:16px;font-weight:500;color:var(--ink);line-height:1.5;margin-bottom:6px}
+.news-d{font-size:14.5px;color:var(--ink-2);line-height:1.65}
+.news-m{margin-top:9px;font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:11px;
+color:var(--ink-3);display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:600px;font-size:14px}
+th,td{padding:11px 15px;text-align:right;border-bottom:1px solid var(--rule)}
+th{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:10.5px;font-weight:500;
+letter-spacing:.11em;text-transform:uppercase;color:var(--ink-3);background:var(--card-2);
+border-bottom:1px solid var(--rule-strong)}
+th:first-child,td:first-child,th:nth-child(2),td:nth-child(2){text-align:left}
+tbody tr:last-child td{border-bottom:none}
+td.num{font-family:"IBM Plex Mono",ui-monospace,monospace;font-variant-numeric:tabular-nums}
+td.tkr{font-family:"IBM Plex Mono",ui-monospace,monospace;font-weight:600}
+td.nm{color:var(--ink-2);font-size:13.5px}
+td.hot{color:var(--signal-ink);font-weight:600}
+td.up{color:var(--up)}
+td.down{color:var(--down)}
+.chart{padding:24px 26px 14px}
+.legend{display:flex;flex-wrap:wrap;gap:9px 20px;align-items:center;margin-bottom:18px;
+font-size:12.5px;color:var(--ink-2)}
+.legend span{display:inline-flex;align-items:center;gap:7px;
+font-family:"IBM Plex Mono",ui-monospace,monospace}
+.dot-key{width:11px;height:11px;border-radius:50%;background:var(--signal)}
+.dot-key.hollow{background:var(--card);border:2px solid var(--rule-strong)}
+.zone-key{width:16px;height:11px;background:var(--zone);border:1px solid var(--signal);border-radius:2px}
+.chart-inner{min-width:560px}
+.row{display:grid;grid-template-columns:52px 1fr;align-items:center;gap:14px;height:40px}
+.tick{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:13px;font-weight:600}
+.track{position:relative;height:40px}
+.zone{position:absolute;top:0;bottom:0;left:0;background:var(--zone)}
+.zone-edge{position:absolute;top:0;bottom:0;width:1px;background:var(--signal);opacity:.5}
+.grid{position:absolute;top:0;bottom:0;width:1px;background:var(--rule)}
+.bar{position:absolute;top:50%;height:2px;background:var(--rule-strong);transform:translateY(-50%);border-radius:1px}
+.pt{position:absolute;top:50%;width:11px;height:11px;border-radius:50%;
+transform:translate(-50%,-50%);box-shadow:0 0 0 2px var(--card)}
+.pt.rsi{background:var(--signal)}
+.pt.sig{background:var(--card);border:2px solid var(--rule-strong)}
+.val{position:absolute;top:50%;font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:12px;
+font-variant-numeric:tabular-nums;white-space:nowrap}
+.val.l{transform:translate(-100%,-50%);padding-right:10px;color:var(--signal-ink);font-weight:600}
+.val.r{transform:translateY(-50%);padding-left:10px;color:var(--ink-3)}
+.axis{display:grid;grid-template-columns:52px 1fr;gap:14px;margin-top:4px}
+.axis-track{position:relative;height:22px;border-top:1px solid var(--rule-strong)}
+.axis-lab{position:absolute;top:5px;transform:translateX(-50%);
+font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:11px;color:var(--ink-3)}
+.co{padding:20px 28px;border-bottom:1px solid var(--rule)}
+.co:last-child{border-bottom:none}
+.co-hd{display:flex;align-items:baseline;gap:11px;margin-bottom:9px;flex-wrap:wrap}
+.badge{font-family:"IBM Plex Mono",ui-monospace,monospace;font-weight:600;font-size:13px;
+color:var(--card);background:var(--ink);padding:3px 9px;border-radius:3px}
+.co-hd .co-nm{color:var(--ink-2);font-size:14px}
+.co-hd .rsi{margin-left:auto;font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:12px;
+color:var(--signal-ink);font-weight:600}
+.co-note{font-size:14.5px;color:var(--ink-2);line-height:1.65;margin-bottom:10px}
+ul.src{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+ul.src li{font-size:13px;line-height:1.5}
+ul.src .m{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:10.5px;color:var(--ink-3)}
+.chips{display:flex;flex-wrap:wrap;gap:7px}
+.chip{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:12px;
+font-variant-numeric:tabular-nums;background:var(--card);border:1px solid var(--rule);
+border-radius:999px;padding:4px 11px;color:var(--ink-2)}
+.chip b{color:var(--ink);font-weight:600}
+.empty{color:var(--ink-3);font-size:13.5px;padding:20px 28px}
+footer{margin-top:56px;padding-top:24px;border-top:1px solid var(--rule-strong);font-size:12.5px;
+color:var(--ink-3);display:flex;flex-direction:column;gap:11px}
+footer p{max-width:76ch;line-height:1.65}
+@media(max-width:600px){.wrap{padding:0 16px 70px}.chart{padding:18px 16px 12px}
+.news-item,.co,.brief{padding-left:18px;padding-right:18px}}
+</style></head><body><div class="wrap">
+
+<header>
+  <div class="eyebrow">2026-12-04 · 과매도 종목 + 핵심 뉴스</div>
+  <h1>아침 브리핑</h1>
+  <div class="meta"><span>발송 <b>2026-12-04 06:37 KST</b></span><span>뉴스 구간 <b>2026-12-02 09:00 ~ 2026-12-03 07:00</b></span><span>미국장 기준일 <b>2026-12-03</b></span><span>분석 <b>199종목</b></span><span>조건 충족 <b>6종목</b></span><span>RSI 중앙값 <b>51.33</b></span></div>
+</header>
+
+<section><div class="sec-head"><h2>간밤 시장</h2></div><div class="panel brief"><p>간밤 미국 증시는 대형 기술주와 소프트웨어주 중심으로 약세를 보였다. 세일즈포스가 4분기 매출·이익 가이던스 부진으로 급락했고, 마이크로소프트와 서비스나우 등 소프트웨어 대형주도 동반 하락했다.</p><p>경제지표 측면에서는 11월 민간부문 고용이 7만6천명 증가로 예상치에 근접하게 나오며 고용시장 둔화 우려를 다소 진정시켰다.</p><p>실적 희비는 종목별로 엇갈렸는데, 스노우플레이크는 매출 서프라이즈와 강한 전망치로 급등했고 메이시스는 가이던스 실망에 크게 떨어졌다.</p><p>중국의 휴머노이드 로봇 및 핵심기술 수출 제한 소식이 알려지며 미중 기술 경쟁에 대한 경계감도 이어졌다.</p><p>투자업계의 전설적 인물 워런 버핏의 별세 소식도 시장의 주요 화두로 떠올랐다.</p></div></section><section><div class="sec-head"><h2>핵심 뉴스</h2><span class="note">7건 · 후보 9건에서 선별</span></div><div class="panel"><div class="news-item"><p class="news-t">스노우플레이크, 3분기 매출 서프라이즈와 강한 전망치로 10% 급등</p><p class="news-d">매출이 예상치를 상회하고 향후 전망도 강하게 제시되며 주가가 크게 올랐다.</p><div class="news-m"><span>CNBC Earnings</span><span>·</span><span>12/03 06:37 KST</span><span>·</span><span><a href="https://www.cnbc.com/2026/12/02/snowflake-snow-q3-earnings-report-2027.html" target="_blank" rel="noopener">원문</a></span></div></div><div class="news-item"><p class="news-t">메이시스, 가이던스 실망에 주가 15% 급락</p><p class="news-d">월가 예상을 밑도는 실적 가이던스를 내놓으며 주가가 크게 떨어졌다.</p><div class="news-m"><span>CNBC Earnings</span><span>·</span><span>12/03 02:39 KST</span><span>·</span><span><a href="https://www.cnbc.com/2026/12/02/macys-m-q3-2026-earnings.html" target="_blank" rel="noopener">원문</a></span></div></div><div class="news-item"><p class="news-t">11월 민간부문 고용 7만6천명 증가, 예상치에 근접</p><p class="news-d">ADP 민간고용 지표가 예상과 비슷한 수준을 기록하며 고용시장 둔화 우려를 다소 완화했다.</p><div class="news-m"><span>CNBC Markets</span><span>·</span><span>12/03 00:25 KST</span><span>·</span><span><a href="https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html" target="_blank" rel="noopener">원문</a></span></div></div><div class="news-item"><p class="news-t">중국, 휴머노이드 로봇 및 핵심기술 수출 제한</p><p class="news-d">중국이 로봇 관련 기술 수출을 통제하면서 미중 기술 경쟁과 공급망에 대한 우려가 다시 부각됐다.</p><div class="news-m"><span>CNBC Finance</span><span>·</span><span>12/02 22:11 KST</span><span>·</span><span><a href="https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html" target="_blank" rel="noopener">원문</a></span></div></div><div class="news-item"><p class="news-t">젠슨 황의 엔비디아 복귀, 미중 AI 경쟁은 칩 이상의 문제</p><p class="news-d">엔비디아를 둘러싼 AI 인재 유치 경쟁이 미중 기술 패권 경쟁의 핵심 변수로 부각됐다.</p><div class="news-m"><span>CNBC Finance</span><span>·</span><span>12/02 22:21 KST</span><span>·</span><span><a href="https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html" target="_blank" rel="noopener">원문</a></span></div></div><div class="news-item"><p class="news-t">워런 버핏, 96세로 별세</p><p class="news-d">투자업계의 전설적 인물인 버핏의 사망 소식이 전해지며 버크셔 해서웨이 등 관련 종목에 관심이 집중됐다.</p><div class="news-m"><span>CNBC Finance</span><span>·</span><span>12/02 10:10 KST</span><span>·</span><span><a href="https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html" target="_blank" rel="noopener">원문</a></span></div></div><div class="news-item"><p class="news-t">호주 3분기 성장률 1.9%로 1년래 최저, 예상치 하회</p><p class="news-d">호주 경제성장이 예상보다 둔화되며 글로벌 성장 둔화 우려를 키웠다.</p><div class="news-m"><span>CNBC Markets</span><span>·</span><span>12/02 17:28 KST</span><span>·</span><span><a href="https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html" target="_blank" rel="noopener">원문</a></span></div></div></div></section><section><div class="sec-head"><h2>과매도 종목</h2><span class="note">RSI(14) ≤ 33 · RSI 낮은 순</span></div><div class="panel scroll"><table><thead><tr><th>티커</th><th>기업</th><th>시총 순위</th><th>종가</th><th>전일 대비</th><th>RSI(14)</th><th>시그널</th><th>시가총액</th></tr></thead><tbody><tr><td class="tkr">NOW</td><td class="nm">ServiceNow, Inc.</td><td class="num">182</td><td class="num">$87.75</td><td class="num down">-2.54%</td><td class="num hot">27.91</td><td class="num">28.95</td><td class="num">$93.4B</td></tr><tr><td class="tkr">CRM</td><td class="nm">Salesforce, Inc.</td><td class="num">99</td><td class="num">$182.88</td><td class="num down">-4.93%</td><td class="num hot">30.90</td><td class="num">32.13</td><td class="num">$158.1B</td></tr><tr><td class="tkr">MSFT</td><td class="nm">Microsoft Corporation</td><td class="num">5</td><td class="num">$467.11</td><td class="num down">-1.98%</td><td class="num hot">31.77</td><td class="num">39.44</td><td class="num">$3,538.9B</td></tr><tr><td class="tkr">COF</td><td class="nm">Capital One Financial Corporatio</td><td class="num">147</td><td class="num">$179.46</td><td class="num down">-1.87%</td><td class="num hot">32.16</td><td class="num">33.35</td><td class="num">$110.0B</td></tr><tr><td class="tkr">PBR</td><td class="nm">Petroleo Brasileiro S.A. Petrobr</td><td class="num">151</td><td class="num">$16.48</td><td class="num down">-1.90%</td><td class="num hot">32.34</td><td class="num">27.11</td><td class="num">$108.3B</td></tr><tr><td class="tkr">BNS</td><td class="nm">Bank Nova Scotia Halifax Pfd 3 O</td><td class="num">162</td><td class="num">$84.04</td><td class="num down">-0.14%</td><td class="num hot">32.88</td><td class="num">35.25</td><td class="num">$101.8B</td></tr></tbody></table></div></section><section><div class="sec-head"><h2>RSI와 시그널선</h2><span class="note">채워진 점 = RSI · 빈 점 = 시그널</span></div><div class="panel chart"><div class="legend"><span><i class="dot-key"></i>RSI(14)</span><span><i class="dot-key hollow"></i>시그널 SMA(14)</span><span><i class="zone-key"></i>과매도 구간</span></div><div class="scroll"><div class="chart-inner"><div class="row"><div class="tick">NOW</div><div class="track"><div class="zone" style="width:43.33%"></div><div class="zone-edge" style="left:43.33%"></div><div class="grid" style="left:16.67%"></div><div class="grid" style="left:33.33%"></div><div class="grid" style="left:50.00%"></div><div class="grid" style="left:66.67%"></div><div class="grid" style="left:83.33%"></div><div class="bar" style="left:26.37%;width:3.47%"></div><div class="val l" style="left:26.37%">27.91</div><div class="pt rsi" style="left:26.37%"></div><div class="pt sig" style="left:29.83%"></div><div class="val r" style="left:29.83%">28.95</div></div></div><div class="row"><div class="tick">CRM</div><div class="track"><div class="zone" style="width:43.33%"></div><div class="zone-edge" style="left:43.33%"></div><div class="grid" style="left:16.67%"></div><div class="grid" style="left:33.33%"></div><div class="grid" style="left:50.00%"></div><div class="grid" style="left:66.67%"></div><div class="grid" style="left:83.33%"></div><div class="bar" style="left:36.33%;width:4.10%"></div><div class="val l" style="left:36.33%">30.90</div><div class="pt rsi" style="left:36.33%"></div><div class="pt sig" style="left:40.43%"></div><div class="val r" style="left:40.43%">32.13</div></div></div><div class="row"><div class="tick">MSFT</div><div class="track"><div class="zone" style="width:43.33%"></div><div class="zone-edge" style="left:43.33%"></div><div class="grid" style="left:16.67%"></div><div class="grid" style="left:33.33%"></div><div class="grid" style="left:50.00%"></div><div class="grid" style="left:66.67%"></div><div class="grid" style="left:83.33%"></div><div class="bar" style="left:39.23%;width:25.57%"></div><div class="val l" style="left:39.23%">31.77</div><div class="pt rsi" style="left:39.23%"></div><div class="pt sig" style="left:64.80%"></div><div class="val r" style="left:64.80%">39.44</div></div></div><div class="row"><div class="tick">COF</div><div class="track"><div class="zone" style="width:43.33%"></div><div class="zone-edge" style="left:43.33%"></div><div class="grid" style="left:16.67%"></div><div class="grid" style="left:33.33%"></div><div class="grid" style="left:50.00%"></div><div class="grid" style="left:66.67%"></div><div class="grid" style="left:83.33%"></div><div class="bar" style="left:40.53%;width:3.97%"></div><div class="val l" style="left:40.53%">32.16</div><div class="pt rsi" style="left:40.53%"></div><div class="pt sig" style="left:44.50%"></div><div class="val r" style="left:44.50%">33.35</div></div></div><div class="row"><div class="tick">PBR</div><div class="track"><div class="zone" style="width:43.33%"></div><div class="zone-edge" style="left:43.33%"></div><div class="grid" style="left:16.67%"></div><div class="grid" style="left:33.33%"></div><div class="grid" style="left:50.00%"></div><div class="grid" style="left:66.67%"></div><div class="grid" style="left:83.33%"></div><div class="bar" style="left:23.70%;width:17.43%"></div><div class="val l" style="left:41.13%">32.34</div><div class="pt rsi" style="left:41.13%"></div><div class="pt sig" style="left:23.70%"></div><div class="val r" style="left:23.70%">27.11</div></div></div><div class="row"><div class="tick">BNS</div><div class="track"><div class="zone" style="width:43.33%"></div><div class="zone-edge" style="left:43.33%"></div><div class="grid" style="left:16.67%"></div><div class="grid" style="left:33.33%"></div><div class="grid" style="left:50.00%"></div><div class="grid" style="left:66.67%"></div><div class="grid" style="left:83.33%"></div><div class="bar" style="left:42.93%;width:7.90%"></div><div class="val l" style="left:42.93%">32.88</div><div class="pt rsi" style="left:42.93%"></div><div class="pt sig" style="left:50.83%"></div><div class="val r" style="left:50.83%">35.25</div></div></div><div class="axis"><div></div><div class="axis-track"><span class="axis-lab" style="left:0.00%">20</span><span class="axis-lab" style="left:16.67%">25</span><span class="axis-lab" style="left:33.33%">30</span><span class="axis-lab" style="left:50.00%">35</span><span class="axis-lab" style="left:66.67%">40</span><span class="axis-lab" style="left:83.33%">45</span><span class="axis-lab" style="left:100.00%">50</span></div></div></div></div></div></section><section><div class="sec-head"><h2>종목별 배경</h2></div><div class="panel"><div class="co"><div class="co-hd"><span class="badge">NOW</span><span class="co-nm">ServiceNow, Inc.</span><span class="rsi">RSI 27.91</span></div><p class="co-note">관련 뉴스는 CEO 인물 기사와 투자자 관심 언급 등 일반 기사 위주로, 주가 하락을 설명할 만한 뚜렷한 호재·악재 보도는 보이지 않음.</p><ul class="src"><li><a href="https://finance.yahoo.com/markets/stocks/articles/every-homebuyer-signs-docusign-now-201312155.html" target="_blank" rel="noopener">Every Homebuyer Signs With DocuSign—Now Profit Is Set to Jump 222%</a><br><span class="m">Investing.com · 12/03 05:13 KST</span></li><li><a href="https://finance.yahoo.com/small-business/articles/servicenow-ceo-bought-deli-16-155342769.html" target="_blank" rel="noopener">ServiceNow CEO bought a deli at 16—and says he learned the ‘one rule’ about winning that still comes in handy running his $94 billion tech giant</a><br><span class="m">Fortune · 12/03 00:53 KST</span></li><li><a href="https://finance.yahoo.com/markets/stocks/articles/servicenow-inc-now-attracting-investor-130003264.html" target="_blank" rel="noopener">ServiceNow, Inc. (NOW) is Attracting Investor Attention: Here is What You Should Know</a><br><span class="m">Zacks · 12/02 22:00 KST</span></li></ul></div><div class="co"><div class="co-hd"><span class="badge">CRM</span><span class="co-nm">Salesforce, Inc.</span><span class="rsi">RSI 30.90</span></div><p class="co-note">4분기 매출과 이익 가이던스가 예상치에 못 미치며 주가가 급락함.</p><ul class="src"><li><a href="https://finance.yahoo.com/markets/article/salesforce-stock-falls-sharply-after-q4-revenue-profit-guidance-miss-estimates-211629593.html" target="_blank" rel="noopener">Salesforce stock falls sharply after Q4 revenue, profit guidance miss estimates</a><br><span class="m">Yahoo Finance · 12/03 06:16 KST</span></li></ul></div><div class="co"><div class="co-hd"><span class="badge">MSFT</span><span class="co-nm">Microsoft Corporation</span><span class="rsi">RSI 31.77</span></div><p class="co-note" style="color:var(--ink-3)">이 구간에 수집된 기사가 없습니다.</p></div><div class="co"><div class="co-hd"><span class="badge">COF</span><span class="co-nm">Capital One Financial Corporation</span><span class="rsi">RSI 32.16</span></div><p class="co-note">COF에 대한 직접 보도는 없고, 알리(ALLY)의 항공금융 확장 및 마스터카드의 4분기 가이던스(달러 강세 역풍) 등 업종 관련 기사만 보임.</p><ul class="src"><li><a href="https://finance.yahoo.com/markets/stocks/articles/allys-aviation-finance-expansion-bolster-145300056.html" target="_blank" rel="noopener">Will ALLY&#x27;s Aviation Finance Expansion Bolster Its Growth Prospects?</a><br><span class="m">Zacks · 12/02 23:53 KST</span></li><li><a href="https://www.marketbeat.com/instant-alerts/event-mastercard-sees-healthy-q4-spending-but-stronger-dollar-adds-revenue-headwind-2026-12-02/?utm_source=yahoofinance&amp;utm_medium=yahoofinance" target="_blank" rel="noopener">Mastercard Sees Healthy Q4 Spending, but Stronger Dollar Adds Revenue Headwind</a><br><span class="m">MarketBeat · 12/02 17:12 KST</span></li></ul></div><div class="co"><div class="co-hd"><span class="badge">PBR</span><span class="co-nm">Petroleo Brasileiro S.A. Petrobras ADS</span><span class="rsi">RSI 32.34</span></div><p class="co-note">브라질이 베네수엘라의 10억달러 부채를 에너지 거래와 연계하면서 페트로브라스의 사업 복귀 가능성이 거론됨.</p><ul class="src"><li><a href="http://www.intellinews.com/brazil-ties-venezuela-s-1bn-debt-to-energy-deals-as-petrobras-eyes-return-490225/" target="_blank" rel="noopener">Brazil ties Venezuela&#x27;s $1bn debt to energy deals as Petrobras eyes return</a><br><span class="m">IntelliNews · 12/02 23:06 KST</span></li></ul></div><div class="co"><div class="co-hd"><span class="badge">BNS</span><span class="co-nm">Bank Nova Scotia Halifax Pfd 3 Ordinary </span><span class="rsi">RSI 32.88</span></div><p class="co-note">분기 실적에서 신용손실 규모가 예상보다 양호했으나 국제 사업 성장은 부진했고, 집단소송 인증 관련 이슈도 보도됨.</p><ul class="src"><li><a href="https://finance.yahoo.com/markets/stocks/articles/does-bank-nova-scotia-tsx-191546857.html" target="_blank" rel="noopener">What Does Bank Of Nova Scotia (TSX:BNS) Class Action Certification Mean?</a><br><span class="m">Simply Wall St. · 12/03 04:15 KST</span></li><li><a href="https://finance.yahoo.com/markets/stocks/articles/scotiabank-makes-surprising-u-turn-164145977.html" target="_blank" rel="noopener">Scotiabank Makes Surprising U-Turn on Meta Stock</a><br><span class="m">GuruFocus.com · 12/03 01:41 KST</span></li><li><a href="https://www.proactiveinvestors.com/companies/news/1102835/scotiabank-beats-credit-loss-expectations-as-quarterly-profit-rises-but-international-growth-disappoints-1102835.html" target="_blank" rel="noopener">Scotiabank beats credit-loss expectations as quarterly profit rises, but international growth disappoints</a><br><span class="m">Proactive · 12/03 01:04 KST</span></li></ul></div></div></section><section><div class="sec-head"><h2>경계권</h2><span class="note">33 &lt; RSI ≤ 40 · 12종목</span></div><div class="chips"><span class="chip">BAC <b>34.9</b></span><span class="chip">TD <b>35.0</b></span><span class="chip">SAP <b>35.1</b></span><span class="chip">ADBE <b>35.7</b></span><span class="chip">CCZ <b>36.7</b></span><span class="chip">MDT <b>37.5</b></span><span class="chip">PNC <b>38.3</b></span><span class="chip">BABA <b>38.6</b></span><span class="chip">RY <b>38.7</b></span><span class="chip">ING <b>39.0</b></span><span class="chip">UBS <b>39.1</b></span><span class="chip">NVDA <b>39.2</b></span></div></section>
+
+<footer>
+  <p>Nasdaq 스크리너 시총 상위 종목에서 채권·우선주 등 비보통주를 제외한 뒤 일봉 종가로 Wilder 방식 RSI(14)를 계산했습니다. 시그널선은 RSI의 14일 단순이동평균입니다. 뉴스는 Yahoo Finance·CNBC·WSJ·Seeking Alpha 피드에서 위 구간 기사를 모은 뒤
+  한국어로 정리한 것입니다. 표와 차트의 수치는 스캔 결과를 그대로 옮긴 값입니다.</p>
+  <p>투자 권유가 아닙니다. RSI는 가격 모멘텀만 반영하는 기술적 지표로, 낮은 RSI가 저평가를 뜻하지 않습니다.</p>
+</footer>
+
+</div></body></html>
